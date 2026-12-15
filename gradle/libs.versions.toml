@@ -2,7 +2,7 @@ metadata.format.version = "1.1"
 
 [versions]
 
-velocity = "4.3.1"
+velocity = "4.4.1"
 paper = "26.3.build.262-stable"
 sponge = "16.0.0"
 
